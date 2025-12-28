@@ -1,0 +1,39 @@
+// src/styles/_grid.scss
+// Flexible 12-column grid using CSS Grid
+@use 'styles/variables' as *;
+
+.container {
+  width: 100%;
+  max-width: $layout-container-max;
+  margin: 0 auto;
+  padding: 0 $spacing-base;
+}
+
+@for $i from 1 through 12 {
+  .col-#{$i} {
+    grid-column: span $i;
+  }
+}
+
+// Flexbox utilities for alignment
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-base;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.flex-column {
+  flex-direction: column;
+}

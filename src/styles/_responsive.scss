@@ -1,0 +1,17 @@
+// src/styles/_responsive.scss
+// Breakpoints and mixins
+
+$mobile-max: 767px;
+$pc-min: 768px;
+
+@mixin mobile {
+    @media (max-width: #{$mobile-max}) {
+        @content;
+    }
+}
+
+@mixin pc {
+    @media (min-width: #{$pc-min}) {
+        @content;
+    }
+}

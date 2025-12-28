@@ -1,0 +1,38 @@
+// Colors
+$color-white: #ffffff;
+$color-black: #0f1419;
+$color-gray-dark: #333333;
+$color-gray-medium: #536471;
+$color-gray-light: #cccccc;
+
+$color-primary: #1d9bf0;
+$color-primary-hover: rgba(29, 155, 240, 0.1);
+
+$color-like: #f91880;
+$color-like-hover: rgba(249, 24, 128, 0.1);
+
+$color-retweet: #00ba7c;
+$color-retweet-hover: rgba(0, 186, 124, 0.1);
+
+$color-border-light: #eff3f4;
+$color-border-medium: #e1e8ed;
+$color-border-image: #cfd9de;
+
+// Spacing
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 12px;
+$spacing-base: 1rem;
+$spacing-lg: 2rem;
+
+// Layout
+$layout-container-max: 1200px;
+$layout-card-width: 600px;
+$layout-card-max-img-height: 400px;
+
+// Borders
+$border-radius-base: 12px;
+$border-radius-circle: 50%;
+
+// Fonts
+$font-family-base: 'Inter', system-ui, -apple-system, sans-serif;

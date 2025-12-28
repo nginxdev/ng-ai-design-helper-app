@@ -1,0 +1,34 @@
+<div class="tweet-card">
+  <div class="tweet-avatar">
+    <img [src]="profileImage" alt="Profile Image" class="avatar-img">
+  </div>
+
+  <div class="tweet-body">
+    <div class="tweet-header">
+      <span class="display-name">{{ displayName }}</span>
+      <span class="handle">{{ handle }}</span>
+      <span class="separator">·</span>
+      <span class="timestamp">{{ timestamp }}</span>
+    </div>
+
+    <div class="tweet-content">
+      <p>{{ content }}</p>
+      <img *ngIf="postImage" [src]="postImage" class="post-image" alt="Post content" loading="lazy">
+    </div>
+
+    <div class="tweet-actions">
+      <button class="action-btn reply" aria-label="Reply">
+        <span class="icon">↩</span>
+      </button>
+      <button class="action-btn retweet" aria-label="Retweet">
+        <span class="icon">⇄</span>
+      </button>
+      <button class="action-btn like" aria-label="Like">
+        <span class="icon">♡</span>
+      </button>
+      <button class="action-btn share" aria-label="Share">
+        <span class="icon">📤</span>
+      </button>
+    </div>
+  </div>
+</div>

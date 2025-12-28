@@ -1,0 +1,117 @@
+@use 'styles/responsive' as *;
+@use 'styles/variables' as *;
+
+.tweet-card {
+    display: flex;
+    padding: $spacing-base;
+    border: 1px solid $color-border-medium;
+    background-color: $color-white;
+
+    // Responsive logic
+    width: 100%; // Mobile default
+
+    @include pc {
+        width: $layout-card-width; // Fixed width on PC
+        border-radius: $border-radius-base;
+    }
+}
+
+.tweet-avatar {
+    margin-right: $spacing-md;
+    flex-shrink: 0;
+
+    .avatar-img {
+        width: 48px;
+        height: 48px;
+        border-radius: $border-radius-circle;
+        background-color: $color-gray-light;
+    }
+}
+
+.tweet-body {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.tweet-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: $spacing-xs;
+
+    .display-name {
+        font-weight: bold;
+        color: $color-black;
+        margin-right: $spacing-xs;
+    }
+
+    .handle,
+    .timestamp,
+    .separator {
+        color: $color-gray-medium;
+        font-size: 0.95rem;
+    }
+
+    .separator {
+        padding: 0 $spacing-xs;
+    }
+}
+
+.tweet-content {
+    margin-bottom: $spacing-md;
+
+    p {
+        margin: 0;
+        color: $color-black;
+        line-height: 1.5;
+        margin-bottom: $spacing-sm;
+    }
+
+    .post-image {
+        width: 100%;
+        border-radius: $border-radius-base;
+        border: 1px solid $color-border-image;
+        max-height: $layout-card-max-img-height;
+        object-fit: cover;
+    }
+}
+
+.tweet-actions {
+    display: flex;
+    justify-content: space-between;
+    max-width: 425px; // Constrain width of actions
+
+    .action-btn {
+        background: none;
+        border: none;
+        cursor: pointer;
+        color: $color-gray-medium;
+        display: flex;
+        align-items: center;
+        justify-content: center; // Center icon
+        padding: 0; // Remove padding
+        width: 36px; // Fixed width
+        height: 36px; // Fixed height
+        border-radius: $border-radius-circle;
+        transition: background-color 0.2s, color 0.2s;
+
+        .icon {
+            font-size: 1.2rem;
+        }
+
+        &:hover {
+            background-color: $color-primary-hover;
+            color: $color-primary;
+
+            &.like:hover {
+                background-color: $color-like-hover;
+                color: $color-like;
+            }
+
+            &.retweet:hover {
+                background-color: $color-retweet-hover;
+                color: $color-retweet;
+            }
+        }
+    }
+}

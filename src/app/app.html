@@ -1,0 +1,15 @@
+<app-header></app-header>
+<main class="container">
+  <div class="row justify-center" style="margin-top: 1rem; margin-bottom: 2rem;">
+    <div class="col-12 d-flex flex-column align-center stories">
+      <!-- Iterate over posts -->
+      @for (post of posts; track $index) {
+      <div style="margin-bottom: 1rem; width: 100%; display: flex; justify-content: center;">
+        <app-tweet-card [displayName]="post.displayName" [handle]="post.handle" [content]="post.content"
+          [timestamp]="post.timestamp" [profileImage]="post.profileImage" [postImage]="post.postImage">
+        </app-tweet-card>
+      </div>
+      }
+    </div>
+  </div>
+</main>

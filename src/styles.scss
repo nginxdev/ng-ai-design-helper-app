@@ -1,0 +1,27 @@
+/* You can add global styles to this file, and also import other style files */
+@use 'styles/variables' as *;
+@use 'styles/grid';
+@use 'styles/typography';
+@use 'styles/responsive';
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-wrap: break-word; // Ensure text wraps to fit mobile screens
+}
+
+// Global scaling for media
+img,
+svg,
+video {
+    max-width: 100%;
+    height: auto;
+}
